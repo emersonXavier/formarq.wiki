@@ -9,6 +9,7 @@ O usuário fornece uma palavra para funcionar como chave, isto é, o código ASC
 Conteúdo do arquivo de entrada: BOM DIA, PESSOAL.
 Chave: GAVETA.
 Arquivo de saída:
+
 ‘B’ ^ ‘G’,
 ‘O’ ^ ‘A’,
 ‘M’ ^ ‘V’,
